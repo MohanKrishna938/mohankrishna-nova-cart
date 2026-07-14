@@ -1,0 +1,629 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NovaCart — Shop Smarter</title>
+    <meta name="description" content="NovaCart — a modern, premium online shopping destination for electronics, fashion, home and more." />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/header.css" />
+    <link rel="stylesheet" href="css/hero.css" />
+    <link rel="stylesheet" href="css/categories.css" />
+    <link rel="stylesheet" href="css/products.css" />
+    <link rel="stylesheet" href="css/offers.css" />
+    <link rel="stylesheet" href="css/brands.css" />
+    <link rel="stylesheet" href="css/testimonials.css" />
+    <link rel="stylesheet" href="css/newsletter.css" />
+    <link rel="stylesheet" href="css/footer.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+  </head>
+  <body>
+    <!-- ===================== HEADER ===================== -->
+    <header class="site-header">
+      <div class="header-top">
+        <div class="container header-top-inner">
+          <a href="index.html" class="logo">Nova<span>Cart</span></a>
+
+          <form class="search-bar" role="search">
+            <select class="search-category" aria-label="Search category">
+              <option>All Categories</option>
+              <option>Electronics</option>
+              <option>Fashion</option>
+              <option>Mobiles</option>
+              <option>Appliances</option>
+              <option>Grocery</option>
+            </select>
+            <input type="text" placeholder="Search for products, brands and more" aria-label="Search products" />
+            <button type="submit" class="search-btn" aria-label="Search">
+              <span class="icon-search" aria-hidden="true"></span>
+            </button>
+          </form>
+
+          <nav class="header-actions" aria-label="Account actions">
+            <a href="login.html" class="header-action">
+              <span class="icon icon-user" aria-hidden="true"></span>
+              <span>Login</span>
+            </a>
+            <a href="wishlist.html" class="header-action">
+              <span class="icon icon-heart" aria-hidden="true"></span>
+              <span>Wishlist</span>
+            </a>
+            <a href="orders.html" class="header-action">
+              <span class="icon icon-orders" aria-hidden="true"></span>
+              <span>Orders</span>
+            </a>
+            <a href="cart.html" class="header-action cart-action">
+              <span class="icon icon-cart" aria-hidden="true"></span>
+              <span>Cart</span>
+              <span class="cart-count">3</span>
+            </a>
+            <a href="seller.html" class="header-action seller-cta">Become a Seller</a>
+          </nav>
+        </div>
+      </div>
+
+      <nav class="main-nav" aria-label="Category navigation">
+        <div class="container main-nav-inner">
+          <ul class="nav-list">
+            <li><a href="#categories">All Categories</a></li>
+            <li><a href="#deals">Flash Deals</a></li>
+            <li><a href="#trending">Trending</a></li>
+            <li><a href="#brands">Top Brands</a></li>
+            <li><a href="#offers">Offers</a></li>
+            <li><a href="#reviews">Reviews</a></li>
+          </ul>
+          <a href="#support" class="support-link">
+            <span class="icon icon-support" aria-hidden="true"></span>
+            24×7 Support
+          </a>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <!-- ===================== HERO ===================== -->
+      <section class="hero" aria-label="Featured promotion">
+        <div class="container hero-inner">
+          <div class="hero-content">
+            <span class="hero-badge">Season Sale — Up to 60% Off</span>
+            <h1>Everything you need, <br />delivered with <em>Nova</em> speed.</h1>
+            <p class="hero-sub">
+              Discover premium electronics, fashion and home essentials curated for modern living —
+              backed by fast delivery and easy returns.
+            </p>
+            <div class="hero-cta-group">
+              <a href="#deals" class="btn btn-primary">Shop Flash Deals</a>
+              <a href="#categories" class="btn btn-ghost">Explore Categories</a>
+            </div>
+            <div class="hero-stats">
+              <div class="hero-stat"><strong>10M+</strong><span>Happy customers</span></div>
+              <div class="hero-stat"><strong>50K+</strong><span>Products listed</span></div>
+              <div class="hero-stat"><strong>4.8★</strong><span>Average rating</span></div>
+            </div>
+          </div>
+
+          <div class="hero-visual">
+            <div class="hero-illustration" role="img" aria-label="Featured product illustration placeholder">
+              <span>Featured Visual</span>
+            </div>
+            <div class="floating-badge badge-discount">Flat 40% OFF</div>
+            <div class="floating-badge badge-shipping">Free Shipping</div>
+            <div class="floating-badge badge-rating">4.9 ★ Rated</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================== SHOPPING CATEGORIES ===================== -->
+      <section class="categories" id="categories" aria-labelledby="categories-heading">
+        <div class="container">
+          <div class="section-heading">
+            <h2 id="categories-heading">Shop by Category</h2>
+            <p>Browse our most popular departments</p>
+          </div>
+
+          <div class="category-grid">
+            <a href="#" class="category-card">
+              <span class="category-icon" aria-hidden="true">⬡</span>
+              <span class="category-title">Electronics</span>
+            </a>
+            <a href="#" class="category-card">
+              <span class="category-icon" aria-hidden="true">◆</span>
+              <span class="category-title">Fashion</span>
+            </a>
+            <a href="#" class="category-card">
+              <span class="category-icon" aria-hidden="true">◧</span>
+              <span class="category-title">Mobiles</span>
+            </a>
+            <a href="#" class="category-card">
+              <span class="category-icon" aria-hidden="true">▣</span>
+              <span class="category-title">Appliances</span>
+            </a>
+            <a href="#" class="category-card">
+              <span class="category-icon" aria-hidden="true">⬢</span>
+              <span class="category-title">Grocery</span>
+            </a>
+            <a href="#" class="category-card">
+              <span class="category-icon" aria-hidden="true">◩</span>
+              <span class="category-title">Furniture</span>
+            </a>
+            <a href="#" class="category-card">
+              <span class="category-icon" aria-hidden="true">✦</span>
+              <span class="category-title">Beauty</span>
+            </a>
+            <a href="#" class="category-card">
+              <span class="category-icon" aria-hidden="true">●</span>
+              <span class="category-title">Sports</span>
+            </a>
+            <a href="#" class="category-card">
+              <span class="category-icon" aria-hidden="true">▤</span>
+              <span class="category-title">Books</span>
+            </a>
+            <a href="#" class="category-card">
+              <span class="category-icon" aria-hidden="true">◈</span>
+              <span class="category-title">Gaming</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================== FLASH DEALS ===================== -->
+      <section class="products flash-deals" id="deals" aria-labelledby="deals-heading">
+        <div class="container">
+          <div class="section-heading section-heading-row">
+            <div>
+              <h2 id="deals-heading">Flash Deals</h2>
+              <p>Limited-time offers — grab them before they're gone</p>
+            </div>
+            <span class="deal-timer">Ends in 06:42:15</span>
+          </div>
+
+          <div class="product-grid">
+            <!-- Product 1 -->
+            <article class="product-card">
+              <div class="product-badge">-45%</div>
+              <div class="product-image-placeholder">
+                <img src="images/headphones.svg" alt="Wireless Over-Ear Headphones" loading="lazy" />
+              </div>
+              <div class="product-body">
+                <h3 class="product-title">Wireless Over-Ear Headphones</h3>
+                <p class="product-desc">Active noise cancellation, 40h battery life</p>
+                <div class="product-rating"><span class="stars">★★★★☆</span><span class="reviews">(1,204)</span></div>
+                <div class="product-price"><span class="price-old">$129.99</span><span class="price-new">$71.49</span></div>
+                <p class="stock-status in-stock">In Stock</p>
+                <button class="btn btn-add-cart" type="button">Add to Cart</button>
+              </div>
+            </article>
+            <!-- Product 2 -->
+            <article class="product-card">
+              <div class="product-badge">-30%</div>
+              <div class="product-image-placeholder">
+                <img src="images/fitness-watch.svg" alt="Smart Fitness Watch" loading="lazy" />
+              </div>
+              <div class="product-body">
+                <h3 class="product-title">Smart Fitness Watch</h3>
+                <p class="product-desc">Heart-rate, SpO2 and sleep tracking</p>
+                <div class="product-rating"><span class="stars">★★★★★</span><span class="reviews">(892)</span></div>
+                <div class="product-price"><span class="price-old">$89.00</span><span class="price-new">$62.30</span></div>
+                <p class="stock-status in-stock">In Stock</p>
+                <button class="btn btn-add-cart" type="button">Add to Cart</button>
+              </div>
+            </article>
+            <!-- Product 3 -->
+            <article class="product-card">
+              <div class="product-badge">-25%</div>
+              <div class="product-image-placeholder">
+                <img src="images/speaker.svg" alt="Portable Bluetooth Speaker" loading="lazy" />
+              </div>
+              <div class="product-body">
+                <h3 class="product-title">Portable Bluetooth Speaker</h3>
+                <p class="product-desc">Waterproof design, 20h playtime</p>
+                <div class="product-rating"><span class="stars">★★★★☆</span><span class="reviews">(540)</span></div>
+                <div class="product-price"><span class="price-old">$59.99</span><span class="price-new">$44.99</span></div>
+                <p class="stock-status low-stock">Only 4 left</p>
+                <button class="btn btn-add-cart" type="button">Add to Cart</button>
+              </div>
+            </article>
+            <!-- Product 4 -->
+            <article class="product-card">
+              <div class="product-badge">-50%</div>
+              <div class="product-image-placeholder">
+                <img src="images/action-camera.svg" alt="4K Ultra HD Action Camera" loading="lazy" />
+              </div>
+              <div class="product-body">
+                <h3 class="product-title">4K Ultra HD Action Camera</h3>
+                <p class="product-desc">Includes mounting kit and case</p>
+                <div class="product-rating"><span class="stars">★★★★☆</span><span class="reviews">(310)</span></div>
+                <div class="product-price"><span class="price-old">$149.00</span><span class="price-new">$74.50</span></div>
+                <p class="stock-status in-stock">In Stock</p>
+                <button class="btn btn-add-cart" type="button">Add to Cart</button>
+              </div>
+            </article>
+            <!-- Product 5 -->
+            <article class="product-card">
+              <div class="product-badge">-20%</div>
+              <div class="product-image-placeholder">
+                <img src="images/office-chair.svg" alt="Ergonomic Mesh Office Chair" loading="lazy" />
+              </div>
+              <div class="product-body">
+                <h3 class="product-title">Ergonomic Mesh Office Chair</h3>
+                <p class="product-desc">Adjustable lumbar support</p>
+                <div class="product-rating"><span class="stars">★★★★★</span><span class="reviews">(675)</span></div>
+                <div class="product-price"><span class="price-old">$219.00</span><span class="price-new">$175.20</span></div>
+                <p class="stock-status in-stock">In Stock</p>
+                <button class="btn btn-add-cart" type="button">Add to Cart</button>
+              </div>
+            </article>
+            <!-- Product 6 -->
+            <article class="product-card">
+              <div class="product-badge">-35%</div>
+              <div class="product-image-placeholder">
+                <img src="images/air-fryer.svg" alt="Stainless Steel Air Fryer 6L" loading="lazy" />
+              </div>
+              <div class="product-body">
+                <h3 class="product-title">Stainless Steel Air Fryer 6L</h3>
+                <p class="product-desc">Oil-free frying, 8 preset modes</p>
+                <div class="product-rating"><span class="stars">★★★★☆</span><span class="reviews">(1,022)</span></div>
+                <div class="product-price"><span class="price-old">$99.99</span><span class="price-new">$64.99</span></div>
+                <p class="stock-status low-stock">Only 2 left</p>
+                <button class="btn btn-add-cart" type="button">Add to Cart</button>
+              </div>
+            </article>
+            <!-- Product 7 -->
+            <article class="product-card">
+              <div class="product-badge">-15%</div>
+              <div class="product-image-placeholder">
+                <img src="images/keyboard.svg" alt="Mechanical Gaming Keyboard" loading="lazy" />
+              </div>
+              <div class="product-body">
+                <h3 class="product-title">Mechanical Gaming Keyboard</h3>
+                <p class="product-desc">RGB backlight, hot-swappable switches</p>
+                <div class="product-rating"><span class="stars">★★★★☆</span><span class="reviews">(430)</span></div>
+                <div class="product-price"><span class="price-old">$79.00</span><span class="price-new">$67.15</span></div>
+                <p class="stock-status in-stock">In Stock</p>
+                <button class="btn btn-add-cart" type="button">Add to Cart</button>
+              </div>
+            </article>
+            <!-- Product 8 -->
+            <article class="product-card">
+              <div class="product-badge">-40%</div>
+              <div class="product-image-placeholder">
+                <img src="images/wallet.svg" alt="Slim Leather Wallet" loading="lazy" />
+              </div>
+              <div class="product-body">
+                <h3 class="product-title">Slim Leather Wallet</h3>
+                <p class="product-desc">RFID-blocking, genuine leather</p>
+                <div class="product-rating"><span class="stars">★★★★★</span><span class="reviews">(268)</span></div>
+                <div class="product-price"><span class="price-old">$45.00</span><span class="price-new">$27.00</span></div>
+                <p class="stock-status in-stock">In Stock</p>
+                <button class="btn btn-add-cart" type="button">Add to Cart</button>
+              </div>
+            </article>
+            <!-- Product 9 -->
+            <article class="product-card">
+              <div class="product-badge">-28%</div>
+              <div class="product-image-placeholder">
+                <img src="images/cookware.svg" alt="Ceramic Cookware Set" loading="lazy" />
+              </div>
+              <div class="product-body">
+                <h3 class="product-title">Ceramic Cookware Set (10-pc)</h3>
+                <p class="product-desc">Non-stick, PFOA-free coating</p>
+                <div class="product-rating"><span class="stars">★★★★☆</span><span class="reviews">(198)</span></div>
+                <div class="product-price"><span class="price-old">$139.00</span><span class="price-new">$100.08</span></div>
+                <p class="stock-status in-stock">In Stock</p>
+                <button class="btn btn-add-cart" type="button">Add to Cart</button>
+              </div>
+            </article>
+            <!-- Product 10 -->
+            <article class="product-card">
+              <div class="product-badge">-33%</div>
+              <div class="product-image-placeholder">
+                <img src="images/running-shoes.svg" alt="Running Shoes Cloud Series" loading="lazy" />
+              </div>
+              <div class="product-body">
+                <h3 class="product-title">Running Shoes — Cloud Series</h3>
+                <p class="product-desc">Breathable knit, cushioned sole</p>
+                <div class="product-rating"><span class="stars">★★★★☆</span><span class="reviews">(742)</span></div>
+                <div class="product-price"><span class="price-old">$89.99</span><span class="price-new">$60.29</span></div>
+                <p class="stock-status in-stock">In Stock</p>
+                <button class="btn btn-add-cart" type="button">Add to Cart</button>
+              </div>
+            </article>
+            <!-- Product 11 -->
+            <article class="product-card">
+              <div class="product-badge">-22%</div>
+              <div class="product-image-placeholder">
+                <img src="images/diffuser.svg" alt="Aroma Diffuser and Humidifier" loading="lazy" />
+              </div>
+              <div class="product-body">
+                <h3 class="product-title">Aroma Diffuser & Humidifier</h3>
+                <p class="product-desc">7-color LED, whisper-quiet motor</p>
+                <div class="product-rating"><span class="stars">★★★★★</span><span class="reviews">(356)</span></div>
+                <div class="product-price"><span class="price-old">$34.99</span><span class="price-new">$27.29</span></div>
+                <p class="stock-status in-stock">In Stock</p>
+                <button class="btn btn-add-cart" type="button">Add to Cart</button>
+              </div>
+            </article>
+            <!-- Product 12 -->
+            <article class="product-card">
+              <div class="product-badge">-48%</div>
+              <div class="product-image-placeholder">
+                <img src="images/drone.svg" alt="Compact Drone with HD Camera" loading="lazy" />
+              </div>
+              <div class="product-body">
+                <h3 class="product-title">Compact Drone with HD Camera</h3>
+                <p class="product-desc">One-tap takeoff, 25min flight time</p>
+                <div class="product-rating"><span class="stars">★★★★☆</span><span class="reviews">(129)</span></div>
+                <div class="product-price"><span class="price-old">$199.00</span><span class="price-new">$103.48</span></div>
+                <p class="stock-status low-stock">Only 5 left</p>
+                <button class="btn btn-add-cart" type="button">Add to Cart</button>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================== TRENDING PRODUCTS ===================== -->
+      <section class="products trending" id="trending" aria-labelledby="trending-heading">
+        <div class="container">
+          <div class="section-heading">
+            <h2 id="trending-heading">Trending Products</h2>
+            <p>Loved by shoppers this week</p>
+          </div>
+
+          <div class="trending-grid">
+            <article class="trending-card">
+              <div class="trending-image-placeholder">
+                <img src="images/backpack.svg" alt="Minimalist Backpack" loading="lazy" />
+              </div>
+              <button class="wishlist-btn" type="button" aria-label="Add to wishlist">♡</button>
+              <div class="trending-body">
+                <h3 class="trending-title">Minimalist Backpack</h3>
+                <div class="trending-rating"><span class="stars">★★★★★</span></div>
+                <p class="trending-price">$54.00</p>
+                <button class="btn btn-quick-view" type="button">Quick View</button>
+              </div>
+            </article>
+            <article class="trending-card">
+              <div class="trending-image-placeholder">
+                <img src="images/earbuds.svg" alt="Noise-Isolating Earbuds" loading="lazy" />
+              </div>
+              <button class="wishlist-btn" type="button" aria-label="Add to wishlist">♡</button>
+              <div class="trending-body">
+                <h3 class="trending-title">Noise-Isolating Earbuds</h3>
+                <div class="trending-rating"><span class="stars">★★★★☆</span></div>
+                <p class="trending-price">$38.50</p>
+                <button class="btn btn-quick-view" type="button">Quick View</button>
+              </div>
+            </article>
+            <article class="trending-card">
+              <div class="trending-image-placeholder">
+                <img src="images/skincare.svg" alt="Skincare Gift Set" loading="lazy" />
+              </div>
+              <button class="wishlist-btn" type="button" aria-label="Add to wishlist">♡</button>
+              <div class="trending-body">
+                <h3 class="trending-title">Skincare Gift Set</h3>
+                <div class="trending-rating"><span class="stars">★★★★★</span></div>
+                <p class="trending-price">$46.90</p>
+                <button class="btn btn-quick-view" type="button">Quick View</button>
+              </div>
+            </article>
+            <article class="trending-card">
+              <div class="trending-image-placeholder">
+                <img src="images/desk-lamp.svg" alt="Smart LED Desk Lamp" loading="lazy" />
+              </div>
+              <button class="wishlist-btn" type="button" aria-label="Add to wishlist">♡</button>
+              <div class="trending-body">
+                <h3 class="trending-title">Smart LED Desk Lamp</h3>
+                <div class="trending-rating"><span class="stars">★★★★☆</span></div>
+                <p class="trending-price">$29.99</p>
+                <button class="btn btn-quick-view" type="button">Quick View</button>
+              </div>
+            </article>
+            <article class="trending-card">
+              <div class="trending-image-placeholder">
+                <img src="images/bottle.svg" alt="Insulated Steel Bottle" loading="lazy" />
+              </div>
+              <button class="wishlist-btn" type="button" aria-label="Add to wishlist">♡</button>
+              <div class="trending-body">
+                <h3 class="trending-title">Insulated Steel Bottle</h3>
+                <div class="trending-rating"><span class="stars">★★★★★</span></div>
+                <p class="trending-price">$21.00</p>
+                <button class="btn btn-quick-view" type="button">Quick View</button>
+              </div>
+            </article>
+            <article class="trending-card">
+              <div class="trending-image-placeholder">
+                <img src="images/coffee-set.svg" alt="Compact Espresso Maker" loading="lazy" />
+              </div>
+              <button class="wishlist-btn" type="button" aria-label="Add to wishlist">♡</button>
+              <div class="trending-body">
+                <h3 class="trending-title">Compact Espresso Maker</h3>
+                <div class="trending-rating"><span class="stars">★★★★☆</span></div>
+                <p class="trending-price">$118.00</p>
+                <button class="btn btn-quick-view" type="button">Quick View</button>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================== MEGA PROMOTIONAL BANNER ===================== -->
+      <section class="mega-banner" id="offers" aria-label="Seasonal mega offer">
+        <div class="container mega-banner-inner">
+          <h2>NovaCart Mega Sale</h2>
+          <p>Up to 60% off across electronics, fashion &amp; home — this weekend only.</p>
+          <a href="#deals" class="btn btn-accent">Grab the Deal</a>
+        </div>
+      </section>
+
+      <!-- ===================== TOP BRANDS ===================== -->
+      <section class="brands" id="brands" aria-labelledby="brands-heading">
+        <div class="container">
+          <div class="section-heading">
+            <h2 id="brands-heading">Top Brands</h2>
+            <p>Trusted names shoppers keep coming back to</p>
+          </div>
+          <div class="brand-grid">
+            <div class="brand-card"><span>NovaTech</span></div>
+            <div class="brand-card"><span>PixelOne</span></div>
+            <div class="brand-card"><span>UrbanStyle</span></div>
+            <div class="brand-card"><span>Apex</span></div>
+            <div class="brand-card"><span>ZenWear</span></div>
+            <div class="brand-card"><span>FutureHome</span></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================== WHY SHOP WITH US ===================== -->
+      <section class="why-us" aria-labelledby="why-us-heading">
+        <div class="container">
+          <div class="section-heading">
+            <h2 id="why-us-heading">Why Shop With Us</h2>
+          </div>
+          <div class="feature-grid">
+            <div class="feature-card">
+              <span class="feature-icon" aria-hidden="true">🚚</span>
+              <h3>Free Delivery</h3>
+              <p>On all orders over $50, nationwide</p>
+            </div>
+            <div class="feature-card">
+              <span class="feature-icon" aria-hidden="true">🔒</span>
+              <h3>Secure Payment</h3>
+              <p>Encrypted checkout, every time</p>
+            </div>
+            <div class="feature-card">
+              <span class="feature-icon" aria-hidden="true">↺</span>
+              <h3>Easy Returns</h3>
+              <p>30-day hassle-free return policy</p>
+            </div>
+            <div class="feature-card">
+              <span class="feature-icon" aria-hidden="true">☎</span>
+              <h3>24×7 Support</h3>
+              <p>Real humans, always ready to help</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================== CUSTOMER REVIEWS ===================== -->
+      <section class="testimonials" id="reviews" aria-labelledby="testimonials-heading">
+        <div class="container">
+          <div class="section-heading">
+            <h2 id="testimonials-heading">What Our Customers Say</h2>
+          </div>
+          <div class="testimonial-grid">
+            <article class="testimonial-card">
+              <div class="avatar-placeholder" aria-hidden="true">JM</div>
+              <div class="testimonial-rating">★★★★★</div>
+              <p class="testimonial-text">
+                "NovaCart's delivery is unbelievably fast, and the packaging always feels premium. My go-to for
+                electronics now."
+              </p>
+              <p class="testimonial-name">Jordan Miles</p>
+            </article>
+            <article class="testimonial-card">
+              <div class="avatar-placeholder" aria-hidden="true">AR</div>
+              <div class="testimonial-rating">★★★★★</div>
+              <p class="testimonial-text">
+                "Returns were effortless when a size didn't fit. Customer support actually picked up the phone."
+              </p>
+              <p class="testimonial-name">Amara Reyes</p>
+            </article>
+            <article class="testimonial-card">
+              <div class="avatar-placeholder" aria-hidden="true">TK</div>
+              <div class="testimonial-rating">★★★★☆</div>
+              <p class="testimonial-text">
+                "The flash deals section is dangerously good. I've furnished half my apartment through NovaCart."
+              </p>
+              <p class="testimonial-name">Theo Kessler</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================== NEWSLETTER ===================== -->
+      <section class="newsletter">
+        <div class="container newsletter-inner">
+          <h2>Never Miss a Deal</h2>
+          <p>Subscribe for early access to flash sales, new arrivals and members-only offers.</p>
+          <form class="newsletter-form">
+            <input type="email" placeholder="Enter your email address" aria-label="Email address" />
+            <button type="submit" class="btn btn-accent">Subscribe</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <!-- ===================== FOOTER ===================== -->
+    <footer class="site-footer" id="support">
+      <div class="container footer-grid">
+        <div class="footer-col footer-brand">
+          <a href="index.html" class="logo footer-logo">Nova<span>Cart</span></a>
+          <p>Your everyday destination for premium products, honest prices and dependable service.</p>
+          <div class="social-icons" aria-label="Social media links">
+            <a href="#" class="social-icon" aria-label="Facebook">f</a>
+            <a href="#" class="social-icon" aria-label="Twitter">x</a>
+            <a href="#" class="social-icon" aria-label="Instagram">ig</a>
+            <a href="#" class="social-icon" aria-label="YouTube">yt</a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h3>About</h3>
+          <ul>
+            <li><a href="#">Our Story</a></li>
+            <li><a href="#">Careers</a></li>
+            <li><a href="#">Press</a></li>
+            <li><a href="#">Sustainability</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Customer Service</h3>
+          <ul>
+            <li><a href="#">Help Center</a></li>
+            <li><a href="#">Track Order</a></li>
+            <li><a href="#">Shipping Info</a></li>
+            <li><a href="#">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Quick Links</h3>
+          <ul>
+            <li><a href="#deals">Flash Deals</a></li>
+            <li><a href="#trending">Trending</a></li>
+            <li><a href="#brands">Top Brands</a></li>
+            <li><a href="#">Gift Cards</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Policies &amp; Careers</h3>
+          <ul>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Service</a></li>
+            <li><a href="#">Return Policy</a></li>
+            <li><a href="#">Careers at NovaCart</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="container footer-bottom-inner">
+          <p>© 2026 NovaCart. All rights reserved.</p>
+          <p class="footer-tagline">Designed with an original identity — inspired by, not copied from, anyone.</p>
+        </div>
+      </div>
+    </footer>
+    <script src="js/novacart.js"></script>
+  </body>
+</html>

@@ -1,0 +1,505 @@
+/* =========================================================
+   account.css — Login / Register page  (v2 — full rewrite)
+   ========================================================= */
+
+/* ---- Page section ---- */
+.account-section {
+  min-height: calc(100vh - 140px);
+  background: linear-gradient(145deg, #eef2ff 0%, #f0f9ff 45%, #f8fafc 100%);
+  padding: 64px 0 80px;
+  display: flex;
+  align-items: center;
+}
+
+.account-inner {
+  display: grid;
+  grid-template-columns: 1fr 480px;
+  gap: 56px;
+  align-items: center;
+}
+
+/* =========================================================
+   LEFT — Visual / Perks panel
+   ========================================================= */
+.account-visual {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.account-illustration {
+  border-radius: var(--radius-lg);
+  background: linear-gradient(135deg, var(--color-primary) 0%, #6d28d9 50%, var(--color-secondary) 100%);
+  box-shadow: 0 20px 60px rgba(37, 99, 235, 0.28);
+  padding: 48px 40px;
+  position: relative;
+  overflow: hidden;
+  text-align: center;
+}
+
+.account-illustration::before {
+  content: '';
+  position: absolute;
+  inset: 18px;
+  border: 1.5px dashed rgba(255, 255, 255, 0.3);
+  border-radius: calc(var(--radius-lg) - 6px);
+  pointer-events: none;
+}
+
+/* Decorative blobs */
+.account-illustration::after {
+  content: '';
+  position: absolute;
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.06);
+  top: -60px;
+  right: -60px;
+}
+
+.account-illus-inner {
+  position: relative;
+  z-index: 1;
+}
+
+.account-illus-icon {
+  font-size: 3.2rem;
+  margin-bottom: 16px;
+  animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50%       { transform: translateY(-8px); }
+}
+
+.account-illustration span {
+  display: block;
+  font-family: var(--font-heading);
+  font-size: 1.7rem;
+  font-weight: 800;
+  color: #fff;
+  margin-bottom: 8px;
+  letter-spacing: -0.3px;
+}
+
+.account-illustration p {
+  color: rgba(255, 255, 255, 0.75);
+  font-size: 0.92rem;
+}
+
+/* Perks list */
+.account-perks {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  list-style: none;
+}
+
+.account-perks li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--color-text);
+  font-size: 0.93rem;
+  padding: 12px 16px;
+  background: rgba(255, 255, 255, 0.7);
+  border-radius: 12px;
+  backdrop-filter: blur(4px);
+  border: 1px solid rgba(255, 255, 255, 0.9);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.account-perks li:hover {
+  transform: translateX(4px);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06);
+}
+
+.account-perks li::before {
+  content: '✓';
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--color-primary), #6d28d9);
+  color: #fff;
+  font-size: 0.72rem;
+  font-weight: 800;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+/* Trust badges */
+.account-trust-badges {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.trust-badge {
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--color-text-light);
+  background: #fff;
+  border: 1px solid var(--color-border);
+  border-radius: 20px;
+  padding: 6px 14px;
+  white-space: nowrap;
+}
+
+/* =========================================================
+   RIGHT — Form panel
+   ========================================================= */
+.account-panel {
+  background: var(--color-card);
+  border-radius: var(--radius-lg);
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.08), 0 1px 0 rgba(0,0,0,0.04);
+  border: 1px solid var(--color-border);
+  overflow: hidden;
+}
+
+/* ---- Tabs ---- */
+.account-tabs {
+  display: flex;
+  border-bottom: 2px solid var(--color-border);
+}
+
+.account-tab {
+  flex: 1;
+  padding: 18px 24px;
+  font-weight: 700;
+  font-size: 0.95rem;
+  color: var(--color-text-light);
+  cursor: pointer;
+  background: none;
+  border: none;
+  outline: none;
+  position: relative;
+  transition: color 0.25s ease, background 0.25s ease;
+  letter-spacing: 0.2px;
+}
+
+.account-tab:hover {
+  color: var(--color-primary);
+  background: #f8faff;
+}
+
+.account-tab-active {
+  color: var(--color-primary);
+  background: #f8faff;
+}
+
+.account-tab-active::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -2px;
+  height: 2px;
+  background: linear-gradient(90deg, var(--color-primary), #6d28d9);
+  border-radius: 2px 2px 0 0;
+}
+
+/* ---- Forms ---- */
+.account-form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  padding: 32px;
+  animation: fadeSlideIn 0.3s ease;
+}
+
+.account-form.hidden {
+  display: none;
+}
+
+@keyframes fadeSlideIn {
+  from { opacity: 0; transform: translateY(12px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* 2-column row for first/last name */
+.form-row-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+
+/* ---- Form groups ---- */
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.form-group label {
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--color-secondary);
+  letter-spacing: 0.3px;
+  text-transform: uppercase;
+}
+
+/* ---- Input wrapper (icon + field + toggle) ---- */
+.input-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.input-icon {
+  position: absolute;
+  left: 14px;
+  font-size: 1rem;
+  pointer-events: none;
+  line-height: 1;
+  z-index: 1;
+}
+
+.input-wrapper input {
+  width: 100%;
+  padding: 12px 44px 12px 44px;
+  border: 1.5px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  font-size: 0.93rem;
+  color: var(--color-text);
+  background: var(--color-background);
+  outline: none;
+  transition: border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.input-wrapper input:focus {
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+  background: #fff;
+}
+
+.input-wrapper input.input-error {
+  border-color: #ef4444;
+  box-shadow: 0 0 0 3px rgba(239, 68, 68, 0.08);
+}
+
+/* Password toggle button */
+.toggle-pass {
+  position: absolute;
+  right: 12px;
+  background: none;
+  border: none;
+  padding: 4px;
+  cursor: pointer;
+  color: var(--color-text-light);
+  display: flex;
+  align-items: center;
+  transition: color 0.2s;
+}
+
+.toggle-pass:hover { color: var(--color-primary); }
+
+.eye-icon {
+  width: 18px;
+  height: 18px;
+}
+
+/* ---- Password strength ---- */
+.password-strength {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 4px;
+}
+
+.strength-bar {
+  flex: 1;
+  height: 4px;
+  background: var(--color-border);
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+#strength-fill {
+  display: block;
+  height: 100%;
+  width: 0%;
+  border-radius: 4px;
+  transition: width 0.4s ease, background 0.4s ease;
+}
+
+#strength-label {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--color-text-light);
+  min-width: 48px;
+}
+
+/* ---- Inline errors ---- */
+.form-error {
+  font-size: 0.75rem;
+  color: #ef4444;
+  font-weight: 500;
+  display: none;
+}
+
+.form-error.visible { display: block; }
+
+/* ---- Remember / Forgot row ---- */
+.account-form-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.checkbox-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+  font-size: 0.87rem;
+  color: var(--color-text);
+  user-select: none;
+}
+
+.checkbox-row input[type="checkbox"] {
+  width: 16px;
+  height: 16px;
+  accent-color: var(--color-primary);
+  cursor: pointer;
+}
+
+.terms-row {
+  font-size: 0.84rem;
+  align-items: flex-start;
+}
+
+.terms-row .link {
+  color: var(--color-primary);
+  font-weight: 600;
+  text-decoration: underline;
+}
+
+.forgot-link {
+  font-size: 0.84rem;
+  color: var(--color-primary);
+  font-weight: 600;
+  transition: opacity 0.2s;
+}
+
+.forgot-link:hover { opacity: 0.75; }
+
+/* ---- Submit button ---- */
+.btn-block {
+  width: 100%;
+  padding: 14px 20px;
+  font-size: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  position: relative;
+}
+
+.btn-spinner {
+  width: 18px;
+  height: 18px;
+  border: 2px solid rgba(255,255,255,0.4);
+  border-top-color: #fff;
+  border-radius: 50%;
+  animation: spin 0.7s linear infinite;
+}
+
+.btn-spinner.hidden { display: none; }
+
+@keyframes spin { to { transform: rotate(360deg); } }
+
+/* ---- Divider ---- */
+.account-divider {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--color-text-light);
+  font-size: 0.8rem;
+  font-weight: 500;
+}
+
+.account-divider::before,
+.account-divider::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: var(--color-border);
+}
+
+/* ---- Social buttons ---- */
+.social-login-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.btn-social {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 11px 16px;
+  font-size: 0.87rem;
+  font-weight: 600;
+  border: 1.5px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  transition: border-color 0.2s, background 0.2s, box-shadow 0.2s;
+}
+
+.btn-social:hover {
+  border-color: var(--color-primary);
+  background: #f0f5ff;
+  box-shadow: 0 2px 10px rgba(37,99,235,0.08);
+}
+
+.btn-social svg {
+  flex-shrink: 0;
+}
+
+/* ---- Switch link ---- */
+.account-switch {
+  text-align: center;
+  font-size: 0.87rem;
+  color: var(--color-text-light);
+}
+
+.account-switch a {
+  color: var(--color-primary);
+  font-weight: 700;
+  transition: opacity 0.2s;
+}
+
+.account-switch a:hover { opacity: 0.75; }
+
+/* =========================================================
+   RESPONSIVE
+   ========================================================= */
+@media (max-width: 960px) {
+  .account-inner {
+    grid-template-columns: 1fr;
+    max-width: 500px;
+    margin: 0 auto;
+  }
+
+  .account-visual {
+    display: none;
+  }
+}
+
+@media (max-width: 480px) {
+  .account-form {
+    padding: 24px 20px;
+  }
+
+  .form-row-2 {
+    grid-template-columns: 1fr;
+  }
+
+  .social-login-row {
+    grid-template-columns: 1fr;
+  }
+}

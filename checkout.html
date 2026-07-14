@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Checkout — NovaCart</title>
+    <meta name="description" content="Secure checkout on NovaCart. Enter your delivery address and choose from Razorpay or Cash on Delivery." />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/header.css" />
+    <link rel="stylesheet" href="css/footer.css" />
+    <link rel="stylesheet" href="css/cart.css" />
+    <link rel="stylesheet" href="css/checkout.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+  </head>
+  <body>
+    <!-- ===================== HEADER ===================== -->
+    <header class="site-header">
+      <div class="header-top">
+        <div class="container header-top-inner">
+          <a href="index.html" class="logo">Nova<span>Cart</span></a>
+
+          <form class="search-bar" role="search">
+            <select class="search-category" aria-label="Search category">
+              <option>All Categories</option>
+              <option>Electronics</option>
+              <option>Fashion</option>
+              <option>Mobiles</option>
+              <option>Appliances</option>
+              <option>Grocery</option>
+            </select>
+            <input type="text" placeholder="Search for products, brands and more" aria-label="Search products" />
+            <button type="submit" class="search-btn" aria-label="Search">
+              <span class="icon-search" aria-hidden="true"></span>
+            </button>
+          </form>
+
+          <nav class="header-actions" aria-label="Account actions">
+            <a href="login.html" class="header-action">
+              <span class="icon icon-user" aria-hidden="true"></span>
+              <span>Login</span>
+            </a>
+            <a href="wishlist.html" class="header-action">
+              <span class="icon icon-heart" aria-hidden="true"></span>
+              <span>Wishlist</span>
+            </a>
+            <a href="orders.html" class="header-action">
+              <span class="icon icon-orders" aria-hidden="true"></span>
+              <span>Orders</span>
+            </a>
+            <a href="cart.html" class="header-action cart-action">
+              <span class="icon icon-cart" aria-hidden="true"></span>
+              <span>Cart</span>
+              <span class="cart-count">3</span>
+            </a>
+            <a href="seller.html" class="header-action seller-cta">Become a Seller</a>
+          </nav>
+        </div>
+      </div>
+
+      <nav class="main-nav" aria-label="Category navigation">
+        <div class="container main-nav-inner">
+          <ul class="nav-list">
+            <li><a href="index.html#categories">All Categories</a></li>
+            <li><a href="index.html#deals">Flash Deals</a></li>
+            <li><a href="index.html#trending">Trending</a></li>
+            <li><a href="index.html#brands">Top Brands</a></li>
+            <li><a href="index.html#offers">Offers</a></li>
+            <li><a href="index.html#reviews">Reviews</a></li>
+          </ul>
+          <a href="index.html#support" class="support-link">
+            <span class="icon icon-support" aria-hidden="true"></span>
+            24×7 Support
+          </a>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="checkout-section">
+        <div class="container">
+          <div class="section-heading section-heading-row" style="margin-bottom:32px;">
+            <div>
+              <h2>Secure Checkout</h2>
+              <p>Complete your order in just a few steps</p>
+            </div>
+            <a href="cart.html" class="continue-shopping-link">← Back to Cart</a>
+          </div>
+
+          <div class="checkout-layout">
+            <!-- ===== LEFT: Steps ===== -->
+            <div class="checkout-steps">
+
+              <!-- Step 1: Delivery Address -->
+              <div class="checkout-panel panel-active" id="step-address">
+                <div class="panel-header">
+                  <div class="panel-step-num" id="step1-num">1</div>
+                  <h3>Delivery Address</h3>
+                </div>
+                <div class="panel-body" id="step1-body">
+                  <form id="address-form" novalidate>
+                    <div class="field-row">
+                      <div class="field-group">
+                        <label for="co-first-name">First Name *</label>
+                        <input type="text" id="co-first-name" placeholder="John" autocomplete="given-name" />
+                        <span class="field-error-msg" id="err-first-name">Required</span>
+                      </div>
+                      <div class="field-group">
+                        <label for="co-last-name">Last Name *</label>
+                        <input type="text" id="co-last-name" placeholder="Doe" autocomplete="family-name" />
+                        <span class="field-error-msg" id="err-last-name">Required</span>
+                      </div>
+                    </div>
+
+                    <div class="field-row">
+                      <div class="field-group">
+                        <label for="co-email">Email Address *</label>
+                        <input type="email" id="co-email" placeholder="you@example.com" autocomplete="email" />
+                        <span class="field-error-msg" id="err-email">Enter a valid email</span>
+                      </div>
+                      <div class="field-group">
+                        <label for="co-phone">Phone Number *</label>
+                        <input type="tel" id="co-phone" placeholder="+91 98765 43210" autocomplete="tel" />
+                        <span class="field-error-msg" id="err-phone">Required</span>
+                      </div>
+                    </div>
+
+                    <div class="field-row single">
+                      <div class="field-group">
+                        <label for="co-address">Street Address *</label>
+                        <input type="text" id="co-address" placeholder="123, MG Road" autocomplete="street-address" />
+                        <span class="field-error-msg" id="err-address">Required</span>
+                      </div>
+                    </div>
+
+                    <div class="field-row single">
+                      <div class="field-group">
+                        <label for="co-address2">Apartment, suite, etc. (optional)</label>
+                        <input type="text" id="co-address2" placeholder="Apt 4B" autocomplete="address-line2" />
+                      </div>
+                    </div>
+
+                    <div class="field-row">
+                      <div class="field-group">
+                        <label for="co-city">City *</label>
+                        <input type="text" id="co-city" placeholder="Mumbai" autocomplete="address-level2" />
+                        <span class="field-error-msg" id="err-city">Required</span>
+                      </div>
+                      <div class="field-group">
+                        <label for="co-state">State *</label>
+                        <select id="co-state" autocomplete="address-level1">
+                          <option value="">Select State</option>
+                          <option>Andhra Pradesh</option><option>Delhi</option><option>Gujarat</option>
+                          <option>Karnataka</option><option>Kerala</option><option>Maharashtra</option>
+                          <option>Punjab</option><option>Rajasthan</option><option>Tamil Nadu</option>
+                          <option>Telangana</option><option>Uttar Pradesh</option><option>West Bengal</option>
+                          <option>Other</option>
+                        </select>
+                        <span class="field-error-msg" id="err-state">Required</span>
+                      </div>
+                    </div>
+
+                    <div class="field-row">
+                      <div class="field-group">
+                        <label for="co-pincode">PIN Code *</label>
+                        <input type="text" id="co-pincode" placeholder="400001" maxlength="6" autocomplete="postal-code" />
+                        <span class="field-error-msg" id="err-pincode">Enter valid 6-digit PIN</span>
+                      </div>
+                      <div class="field-group">
+                        <label for="co-country">Country</label>
+                        <select id="co-country">
+                          <option>India</option>
+                          <option>United States</option>
+                          <option>United Kingdom</option>
+                          <option>Canada</option>
+                          <option>Australia</option>
+                        </select>
+                      </div>
+                    </div>
+
+                    <div style="margin-top:8px;">
+                      <button type="submit" class="btn btn-primary" id="address-continue-btn" style="padding:14px 32px;">
+                        Continue to Payment →
+                      </button>
+                    </div>
+                  </form>
+                </div>
+              </div>
+
+              <!-- Step 2: Payment -->
+              <div class="checkout-panel" id="step-payment">
+                <div class="panel-header">
+                  <div class="panel-step-num" id="step2-num">2</div>
+                  <h3>Payment Method</h3>
+                </div>
+                <div class="panel-body hidden" id="step2-body">
+                  <div class="payment-options">
+
+                    <!-- Razorpay -->
+                    <div class="payment-option" id="pay-razorpay" data-method="razorpay">
+                      <div class="payment-option-header">
+                        <div class="payment-radio">
+                          <div class="payment-radio-dot"></div>
+                        </div>
+                        <div class="payment-option-info">
+                          <div class="payment-option-title">Pay via Razorpay</div>
+                          <div class="payment-option-sub">Card, UPI, Net Banking, Wallet — all in one</div>
+                        </div>
+                        <div class="payment-option-logo">💳</div>
+                      </div>
+
+                      <!-- Razorpay expanded sub-options -->
+                      <div class="razorpay-details">
+                        <div class="razorpay-tabs">
+                          <button type="button" class="razorpay-tab rz-active" data-rz="card">Credit / Debit Card</button>
+                          <button type="button" class="razorpay-tab" data-rz="upi">UPI</button>
+                          <button type="button" class="razorpay-tab" data-rz="netbanking">Net Banking</button>
+                          <button type="button" class="razorpay-tab" data-rz="wallet">Wallet</button>
+                        </div>
+
+                        <!-- Card fields -->
+                        <div class="rz-card-fields" id="rz-card">
+                          <input type="text" id="rz-card-number" placeholder="Card Number (1234 5678 9012 3456)" maxlength="19" />
+                          <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;">
+                            <input type="text" id="rz-card-expiry" placeholder="MM / YY" maxlength="7" />
+                            <input type="text" id="rz-card-cvv" placeholder="CVV" maxlength="4" />
+                          </div>
+                          <input type="text" id="rz-card-name" placeholder="Name on Card" />
+                        </div>
+
+                        <!-- UPI field -->
+                        <div class="rz-upi-field" id="rz-upi">
+                          <input type="text" id="rz-upi-id" placeholder="yourname@upi" />
+                          <button type="button" class="btn btn-ghost" style="white-space:nowrap;padding:11px 18px;">Verify UPI</button>
+                        </div>
+
+                        <!-- Net Banking placeholder -->
+                        <div id="rz-netbanking" class="rz-card-fields hidden">
+                          <select style="border:1.5px solid var(--color-border);border-radius:var(--radius-sm);padding:11px 14px;width:100%;font-size:0.92rem;outline:none;">
+                            <option value="">Select Your Bank</option>
+                            <option>SBI</option><option>HDFC Bank</option><option>ICICI Bank</option>
+                            <option>Axis Bank</option><option>Kotak Mahindra</option><option>Yes Bank</option>
+                            <option>PNB</option><option>Bank of Baroda</option><option>Other</option>
+                          </select>
+                        </div>
+
+                        <!-- Wallet placeholder -->
+                        <div id="rz-wallet" class="rz-card-fields hidden">
+                          <div style="display:flex;gap:10px;flex-wrap:wrap;">
+                            <button type="button" class="razorpay-tab" style="padding:10px 18px;">Paytm</button>
+                            <button type="button" class="razorpay-tab" style="padding:10px 18px;">PhonePe</button>
+                            <button type="button" class="razorpay-tab" style="padding:10px 18px;">Amazon Pay</button>
+                            <button type="button" class="razorpay-tab" style="padding:10px 18px;">Mobikwik</button>
+                          </div>
+                        </div>
+
+                        <div class="rz-secure-badge">
+                          🔒 Secured by Razorpay — 256-bit SSL encryption
+                        </div>
+                      </div>
+                    </div>
+
+                    <!-- Cash on Delivery -->
+                    <div class="payment-option" id="pay-cod" data-method="cod">
+                      <div class="payment-option-header">
+                        <div class="payment-radio">
+                          <div class="payment-radio-dot"></div>
+                        </div>
+                        <div class="payment-option-info">
+                          <div class="payment-option-title">Cash on Delivery</div>
+                          <div class="payment-option-sub">Pay in cash when your order arrives</div>
+                        </div>
+                        <div class="payment-option-logo">💵</div>
+                      </div>
+                      <div class="cod-info">
+                        ✅ Your order will be confirmed instantly. Please keep exact change ready at the time of delivery. COD available for orders up to ₹10,000.
+                      </div>
+                    </div>
+                  </div>
+
+                  <div style="margin-top:24px;">
+                    <button type="button" class="btn btn-ghost" id="payment-back-btn" style="padding:12px 24px;margin-right:12px;">← Back</button>
+                  </div>
+                </div>
+              </div>
+
+            </div><!-- end .checkout-steps -->
+
+            <!-- ===== RIGHT: Order Summary ===== -->
+            <aside class="checkout-summary">
+              <div class="summary-header">
+                <h3>Order Summary</h3>
+              </div>
+              <div class="summary-items-list" id="checkout-items-list">
+                <!-- Rendered by JS -->
+              </div>
+              <div class="summary-totals">
+                <div class="summary-row">
+                  <span id="co-subtotal-label">Subtotal (0 items)</span>
+                  <span id="co-subtotal">$0.00</span>
+                </div>
+                <div class="summary-row">
+                  <span>Discount</span>
+                  <span class="summary-free" id="co-discount">—</span>
+                </div>
+                <div class="summary-row">
+                  <span>Delivery</span>
+                  <span class="summary-free" id="co-delivery">Free</span>
+                </div>
+                <div class="summary-divider"></div>
+                <div class="summary-row summary-total">
+                  <span>Total</span>
+                  <span id="co-total">$0.00</span>
+                </div>
+              </div>
+
+              <div class="checkout-place-order">
+                <button type="button" class="btn btn-primary" id="place-order-btn" style="width:100%;padding:16px;font-size:1rem;">
+                  Place Order
+                </button>
+              </div>
+              <div class="order-trust">
+                🔒 100% Secure · Easy 30-day Returns · 24×7 Support
+              </div>
+            </aside>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ===================== FOOTER ===================== -->
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div class="footer-col footer-brand">
+          <a href="index.html" class="logo footer-logo">Nova<span>Cart</span></a>
+          <p>Your everyday destination for premium products, honest prices and dependable service.</p>
+          <div class="social-icons" aria-label="Social media links">
+            <a href="#" class="social-icon" aria-label="Facebook">f</a>
+            <a href="#" class="social-icon" aria-label="Twitter">x</a>
+            <a href="#" class="social-icon" aria-label="Instagram">ig</a>
+            <a href="#" class="social-icon" aria-label="YouTube">yt</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h3>About</h3>
+          <ul>
+            <li><a href="#">Our Story</a></li>
+            <li><a href="#">Careers</a></li>
+            <li><a href="#">Press</a></li>
+            <li><a href="#">Sustainability</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>Customer Service</h3>
+          <ul>
+            <li><a href="#">Help Center</a></li>
+            <li><a href="#">Track Order</a></li>
+            <li><a href="#">Shipping Info</a></li>
+            <li><a href="#">Contact Us</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>Quick Links</h3>
+          <ul>
+            <li><a href="index.html#deals">Flash Deals</a></li>
+            <li><a href="index.html#trending">Trending</a></li>
+            <li><a href="index.html#brands">Top Brands</a></li>
+            <li><a href="#">Gift Cards</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>Policies &amp; Careers</h3>
+          <ul>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Service</a></li>
+            <li><a href="#">Return Policy</a></li>
+            <li><a href="#">Careers at NovaCart</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div class="container footer-bottom-inner">
+          <p>© 2026 NovaCart. All rights reserved.</p>
+          <p class="footer-tagline">Designed with an original identity — inspired by, not copied from, anyone.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/novacart.js"></script>
+  </body>
+</html>

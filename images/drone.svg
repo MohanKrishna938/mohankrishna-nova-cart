@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Compact drone with camera">
+  <rect width="800" height="600" rx="40" fill="#ecfeff"/>
+  <rect x="240" y="190" width="320" height="220" rx="45" fill="#0f766e"/>
+  <rect x="290" y="235" width="220" height="130" rx="28" fill="#14b8a6"/>
+  <circle cx="400" cy="300" r="54" fill="#ccfbf1"/>
+  <circle cx="400" cy="300" r="24" fill="#0f766e"/>
+  <path d="M240 300h-70M630 300h-70M400 190v-70M400 430v-70" stroke="#115e59" stroke-width="16" stroke-linecap="round"/>
+  <text x="400" y="520" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="34" font-weight="700" fill="#115e59">Drone</text>
+</svg>

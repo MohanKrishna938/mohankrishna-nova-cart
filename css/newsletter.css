@@ -1,0 +1,47 @@
+/* =========================================================
+   newsletter.css — Email subscription section
+   ========================================================= */
+
+.newsletter {
+  background: linear-gradient(135deg, var(--color-primary), var(--color-primary-dark));
+  color: #fff;
+}
+
+.newsletter-inner {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.newsletter-inner h2 {
+  color: #fff;
+  font-size: 2rem;
+}
+
+.newsletter-inner p {
+  color: rgba(255, 255, 255, 0.85);
+  max-width: 480px;
+  margin-bottom: 12px;
+}
+
+.newsletter-form {
+  display: flex;
+  gap: 12px;
+  width: 100%;
+  max-width: 460px;
+}
+
+.newsletter-form input {
+  flex: 1;
+  padding: 14px 18px;
+  border-radius: var(--radius-sm);
+  border: none;
+  outline: none;
+  font-size: 0.95rem;
+}
+
+.newsletter-form .btn {
+  flex-shrink: 0;
+}

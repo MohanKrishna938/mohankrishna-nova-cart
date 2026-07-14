@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Wireless over-ear headphones">
+  <rect width="800" height="600" rx="40" fill="#eef2ff"/>
+  <rect x="220" y="190" width="360" height="220" rx="110" fill="#1f2937"/>
+  <rect x="255" y="230" width="120" height="140" rx="60" fill="#111827"/>
+  <rect x="425" y="230" width="120" height="140" rx="60" fill="#111827"/>
+  <rect x="260" y="150" width="280" height="90" rx="45" fill="#4f46e5"/>
+  <rect x="300" y="120" width="200" height="50" rx="25" fill="#818cf8"/>
+  <circle cx="315" cy="300" r="14" fill="#f9fafb"/>
+  <circle cx="485" cy="300" r="14" fill="#f9fafb"/>
+  <path d="M301 120c0-40 32-72 72-72h58c40 0 72 32 72 72" stroke="#c7d2fe" stroke-width="18" stroke-linecap="round" fill="none"/>
+  <text x="400" y="520" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="38" font-weight="700" fill="#3730a3">Headphones</text>
+</svg>

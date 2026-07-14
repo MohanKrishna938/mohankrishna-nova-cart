@@ -1,0 +1,284 @@
+/* =========================================================
+   responsive.css — Media queries for laptop, tablet, mobile
+   ========================================================= */
+
+/* ---------- Laptop (<=1200px) ---------- */
+@media (max-width: 1200px) {
+  .category-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .product-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* ---------- Tablet (<=1024px) ---------- */
+@media (max-width: 1024px) {
+  .hero-inner {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .hero-content h1 {
+    font-size: 2.4rem;
+  }
+
+  .hero-sub {
+    margin: 0 auto 32px;
+  }
+
+  .hero-cta-group,
+  .hero-stats {
+    justify-content: center;
+  }
+
+  .hero-visual {
+    margin-top: 40px;
+  }
+
+  .header-top-inner {
+    flex-wrap: wrap;
+  }
+
+  .search-bar {
+    order: 3;
+    flex-basis: 100%;
+  }
+
+  .trending-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .feature-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .brand-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .testimonial-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .footer-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  /* ---------- Seller page ---------- */
+  .seller-hero-inner {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .seller-hero-content .hero-cta-group,
+  .seller-hero-content .hero-stats {
+    justify-content: center;
+  }
+
+  .seller-hero-visual {
+    margin-top: 40px;
+  }
+
+  .seller-benefit-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .steps-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  /* ---------- Login page ---------- */
+  .account-inner {
+    grid-template-columns: 1fr;
+  }
+
+  .account-visual {
+    text-align: center;
+  }
+
+  .account-perks li {
+    text-align: left;
+  }
+
+  /* ---------- Cart page ---------- */
+  .cart-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .cart-summary {
+    position: static;
+  }
+}
+
+/* ---------- Small tablet / large mobile (<=768px) ---------- */
+@media (max-width: 768px) {
+  section {
+    padding: 56px 0;
+  }
+
+  .main-nav-inner {
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .nav-list {
+    flex-wrap: wrap;
+    gap: 16px;
+    justify-content: center;
+    width: 100%;
+  }
+
+  .header-actions {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .category-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .product-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .trending-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .feature-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .brand-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .testimonial-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .mega-banner h2 {
+    font-size: 1.8rem;
+  }
+
+  .footer-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  /* ---------- Seller page ---------- */
+  .seller-benefit-grid,
+  .steps-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+
+  .seller-form {
+    padding: 28px 20px;
+  }
+
+  /* ---------- Login page ---------- */
+  .account-panel {
+    padding: 28px 20px;
+  }
+
+  .social-login-row {
+    grid-template-columns: 1fr;
+  }
+
+  /* ---------- Cart / Wishlist pages ---------- */
+  .section-heading-row {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+
+  .cart-item {
+    grid-template-columns: 96px 1fr;
+  }
+
+  .cart-item-price {
+    grid-column: 1 / -1;
+    flex-direction: row;
+    justify-content: flex-start;
+    gap: 10px;
+  }
+
+  .promo-row {
+    flex-direction: column;
+  }
+}
+
+/* ---------- Mobile (<=480px) ---------- */
+@media (max-width: 480px) {
+  .container {
+    padding: 0 16px;
+  }
+
+  .hero-content h1 {
+    font-size: 1.9rem;
+  }
+
+  .hero-stats {
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .header-top-inner {
+    padding: 14px 16px;
+  }
+
+  .seller-cta {
+    display: none;
+  }
+
+  .category-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .product-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .brand-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .cart-item {
+    grid-template-columns: 1fr;
+  }
+
+  .cart-item-image {
+    max-width: 140px;
+  }
+
+  .cart-item-price {
+    align-items: flex-start;
+  }
+
+  .footer-brand p {
+    margin: 0 auto 20px;
+  }
+
+  .social-icons {
+    justify-content: center;
+  }
+
+  .newsletter-form {
+    flex-direction: column;
+  }
+
+  .footer-bottom-inner {
+    flex-direction: column;
+    text-align: center;
+  }
+}

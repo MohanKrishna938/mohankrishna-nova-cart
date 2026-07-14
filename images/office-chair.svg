@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Ergonomic office chair">
+  <rect width="800" height="600" rx="40" fill="#f5f3ff"/>
+  <rect x="240" y="180" width="320" height="220" rx="30" fill="#6d28d9"/>
+  <rect x="300" y="220" width="200" height="160" rx="28" fill="#7c3aed"/>
+  <rect x="275" y="260" width="250" height="36" rx="18" fill="#ede9fe"/>
+  <rect x="330" y="120" width="140" height="90" rx="18" fill="#4c1d95"/>
+  <rect x="270" y="390" width="260" height="40" rx="20" fill="#a78bfa"/>
+  <rect x="205" y="390" width="80" height="120" rx="20" fill="#4c1d95"/>
+  <rect x="515" y="390" width="80" height="120" rx="20" fill="#4c1d95"/>
+  <text x="400" y="520" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="34" font-weight="700" fill="#5b21b6">Chair</text>
+</svg>

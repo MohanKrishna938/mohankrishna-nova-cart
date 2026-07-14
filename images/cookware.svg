@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Ceramic cookware set">
+  <rect width="800" height="600" rx="40" fill="#fff7ed"/>
+  <rect x="230" y="180" width="340" height="220" rx="40" fill="#fb923c"/>
+  <rect x="260" y="210" width="280" height="160" rx="40" fill="#fff"/>
+  <rect x="280" y="235" width="240" height="110" rx="24" fill="#fdba74"/>
+  <circle cx="310" cy="290" r="14" fill="#9a2c00"/>
+  <circle cx="490" cy="290" r="14" fill="#9a2c00"/>
+  <rect x="300" y="135" width="200" height="30" rx="15" fill="#c2410c"/>
+  <text x="400" y="520" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="32" font-weight="700" fill="#9a2c00">Cookware</text>
+</svg>

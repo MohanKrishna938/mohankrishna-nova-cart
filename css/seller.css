@@ -1,0 +1,237 @@
+/* =========================================================
+   seller.css — Become a Seller page
+   ========================================================= */
+
+/* ---------- Hero ---------- */
+.seller-hero {
+  background: linear-gradient(160deg, #eef2ff 0%, var(--color-background) 55%);
+  padding: 96px 0;
+}
+
+.seller-hero-inner {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  align-items: center;
+  gap: 48px;
+}
+
+.seller-hero-content h1 {
+  font-size: 2.6rem;
+  font-weight: 800;
+  letter-spacing: -0.5px;
+  margin-bottom: 20px;
+}
+
+.seller-hero-sub {
+  font-size: 1.05rem;
+  color: var(--color-text-light);
+  max-width: 480px;
+  margin-bottom: 32px;
+}
+
+.seller-hero-visual {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.seller-illustration {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  max-width: 460px;
+  border-radius: var(--radius-lg);
+  background: linear-gradient(135deg, var(--color-secondary), var(--color-primary-dark));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: rgba(255, 255, 255, 0.85);
+  font-weight: 600;
+  font-family: var(--font-heading);
+  box-shadow: var(--shadow-lg);
+  position: relative;
+  text-align: center;
+  padding: 20px;
+}
+
+.seller-illustration::before {
+  content: '';
+  position: absolute;
+  inset: 20px;
+  border: 1.5px dashed rgba(255, 255, 255, 0.35);
+  border-radius: var(--radius-md);
+}
+
+/* ---------- Benefits ---------- */
+.seller-benefits {
+  background: var(--color-card);
+}
+
+.seller-benefit-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+}
+
+.seller-benefit-card {
+  background: var(--color-background);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: 32px 24px;
+  text-align: center;
+  transition: transform var(--transition-base), box-shadow var(--transition-base);
+}
+
+.seller-benefit-card:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--shadow-md);
+}
+
+.seller-benefit-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--color-primary), var(--color-primary-dark));
+  color: #fff;
+  font-size: 1.3rem;
+  margin-bottom: 16px;
+}
+
+.seller-benefit-card h3 {
+  font-size: 1.05rem;
+  margin-bottom: 8px;
+}
+
+.seller-benefit-card p {
+  color: var(--color-text-light);
+  font-size: 0.88rem;
+}
+
+/* ---------- Steps ---------- */
+.seller-steps {
+  background: var(--color-background);
+}
+
+.steps-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.step-card {
+  background: var(--color-card);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+  padding: 36px 28px;
+  text-align: center;
+  transition: transform var(--transition-base), box-shadow var(--transition-base);
+}
+
+.step-card:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--shadow-md);
+}
+
+.step-number {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: rgba(245, 158, 11, 0.12);
+  color: var(--color-accent);
+  font-weight: 700;
+  font-family: var(--font-heading);
+  margin-bottom: 16px;
+}
+
+.step-card h3 {
+  font-size: 1.05rem;
+  margin-bottom: 8px;
+}
+
+.step-card p {
+  color: var(--color-text-light);
+  font-size: 0.88rem;
+}
+
+/* ---------- Registration form ---------- */
+.seller-form-section {
+  background: var(--color-card);
+}
+
+.seller-form-inner {
+  max-width: 760px;
+}
+
+.seller-form {
+  background: var(--color-background);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.form-group label {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--color-secondary);
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  border: 1.5px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  padding: 12px 14px;
+  background: var(--color-card);
+  color: var(--color-text);
+  outline: none;
+  transition: border-color var(--transition-base);
+  resize: vertical;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  border-color: var(--color-primary);
+}
+
+.checkbox-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.88rem;
+  color: var(--color-text-light);
+}
+
+.checkbox-row input {
+  width: 18px;
+  height: 18px;
+  accent-color: var(--color-primary);
+}
+
+.btn-block {
+  width: 100%;
+}
+
+.seller-cta-active {
+  background: var(--color-primary);
+}

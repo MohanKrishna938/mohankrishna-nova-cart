@@ -1,0 +1,8 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Skincare Gift Set">
+  <rect width="800" height="600" rx="40" fill="#fce7f3"/>
+  <rect x="280" y="160" width="100" height="230" rx="20" fill="#be185d"/>
+  <rect x="300" y="120" width="60" height="40" rx="10" fill="#db2777"/>
+  <rect x="420" y="210" width="100" height="180" rx="20" fill="#9d174d"/>
+  <rect x="440" y="180" width="60" height="30" rx="10" fill="#db2777"/>
+  <text x="400" y="520" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="32" font-weight="700" fill="#881337">Skincare Set</text>
+</svg>

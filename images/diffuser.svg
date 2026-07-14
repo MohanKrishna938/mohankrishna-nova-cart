@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Aroma diffuser and humidifier">
+  <rect width="800" height="600" rx="40" fill="#fdf2f8"/>
+  <rect x="250" y="160" width="300" height="280" rx="50" fill="#be185d"/>
+  <rect x="290" y="205" width="220" height="190" rx="35" fill="#f9a8d4"/>
+  <rect x="320" y="120" width="160" height="48" rx="24" fill="#9d174d"/>
+  <rect x="330" y="250" width="140" height="30" rx="15" fill="#fff"/>
+  <circle cx="360" cy="300" r="18" fill="#fff"/>
+  <circle cx="440" cy="300" r="18" fill="#fff"/>
+  <text x="400" y="520" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="32" font-weight="700" fill="#9d174d">Diffuser</text>
+</svg>

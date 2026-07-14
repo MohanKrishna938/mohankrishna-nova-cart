@@ -1,0 +1,29 @@
+/* =========================================================
+   offers.css — Mega promotional banner
+   ========================================================= */
+
+.mega-banner {
+  background: linear-gradient(120deg, var(--color-secondary), #1e293b 60%, var(--color-primary-dark));
+  color: #fff;
+  padding: 80px 0;
+}
+
+.mega-banner-inner {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 18px;
+}
+
+.mega-banner h2 {
+  color: #fff;
+  font-size: 2.4rem;
+  font-weight: 800;
+}
+
+.mega-banner p {
+  color: #cbd5e1;
+  max-width: 520px;
+  font-size: 1.05rem;
+}

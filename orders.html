@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Orders — NovaCart</title>
+    <meta name="description" content="View order history and track live shipment progress on NovaCart." />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/header.css" />
+    <link rel="stylesheet" href="css/footer.css" />
+    <link rel="stylesheet" href="css/orders.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+  </head>
+  <body>
+    <!-- ===================== HEADER ===================== -->
+    <header class="site-header">
+      <div class="header-top">
+        <div class="container header-top-inner">
+          <a href="index.html" class="logo">Nova<span>Cart</span></a>
+
+          <form class="search-bar" role="search">
+            <select class="search-category" aria-label="Search category">
+              <option>All Categories</option>
+              <option>Electronics</option>
+              <option>Fashion</option>
+              <option>Mobiles</option>
+              <option>Appliances</option>
+              <option>Grocery</option>
+            </select>
+            <input type="text" placeholder="Search for products, brands and more" aria-label="Search products" />
+            <button type="submit" class="search-btn" aria-label="Search">
+              <span class="icon-search" aria-hidden="true"></span>
+            </button>
+          </form>
+
+          <nav class="header-actions" aria-label="Account actions">
+            <a href="login.html" class="header-action">
+              <span class="icon icon-user" aria-hidden="true"></span>
+              <span>Login</span>
+            </a>
+            <a href="wishlist.html" class="header-action">
+              <span class="icon icon-heart" aria-hidden="true"></span>
+              <span>Wishlist</span>
+            </a>
+            <a href="orders.html" class="header-action account-active">
+              <span class="icon icon-orders" aria-hidden="true"></span>
+              <span>Orders</span>
+            </a>
+            <a href="cart.html" class="header-action cart-action">
+              <span class="icon icon-cart" aria-hidden="true"></span>
+              <span>Cart</span>
+              <span class="cart-count">0</span>
+            </a>
+            <a href="seller.html" class="header-action seller-cta">Become a Seller</a>
+          </nav>
+        </div>
+      </div>
+
+      <nav class="main-nav" aria-label="Category navigation">
+        <div class="container main-nav-inner">
+          <ul class="nav-list">
+            <li><a href="index.html#categories">All Categories</a></li>
+            <li><a href="index.html#deals">Flash Deals</a></li>
+            <li><a href="index.html#trending">Trending</a></li>
+            <li><a href="index.html#brands">Top Brands</a></li>
+            <li><a href="index.html#offers">Offers</a></li>
+            <li><a href="index.html#reviews">Reviews</a></li>
+          </ul>
+          <a href="index.html#support" class="support-link">
+            <span class="icon icon-support" aria-hidden="true"></span>
+            24×7 Support
+          </a>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="orders-section">
+        <div class="container">
+          <div class="section-heading section-heading-row" style="margin-bottom:32px;">
+            <div>
+              <h2>My Orders &amp; Tracking</h2>
+              <p>View your purchase history and track live order delivery status</p>
+            </div>
+            <a href="index.html" class="continue-shopping-link">← Continue Shopping</a>
+          </div>
+
+          <div class="orders-layout">
+            <!-- ===== LEFT: Order History ===== -->
+            <div class="orders-history-panel" id="orders-history-list">
+              <!-- Rendered Dynamically by JS -->
+            </div>
+
+            <!-- ===== RIGHT: Track Order Lookup ===== -->
+            <aside class="track-panel">
+              <h3>Track Specific Order</h3>
+              <p>Enter your Order ID (e.g. NC12345678) to view full delivery status and shipping details.</p>
+              <form class="track-form" id="track-lookup-form" novalidate>
+                <input type="text" id="track-order-id-input" placeholder="Order ID (e.g. NC12345678)" required />
+                <button type="submit" class="btn btn-primary">Track</button>
+              </form>
+
+              <!-- Track Lookup Result Area -->
+              <div id="track-lookup-result" style="margin-top: 24px; display: none;">
+                <!-- Filled dynamically by JS -->
+              </div>
+            </aside>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ===================== FOOTER ===================== -->
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div class="footer-col footer-brand">
+          <a href="index.html" class="logo footer-logo">Nova<span>Cart</span></a>
+          <p>Your everyday destination for premium products, honest prices and dependable service.</p>
+          <div class="social-icons" aria-label="Social media links">
+            <a href="#" class="social-icon" aria-label="Facebook">f</a>
+            <a href="#" class="social-icon" aria-label="Twitter">x</a>
+            <a href="#" class="social-icon" aria-label="Instagram">ig</a>
+            <a href="#" class="social-icon" aria-label="YouTube">yt</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h3>About</h3>
+          <ul>
+            <li><a href="#">Our Story</a></li>
+            <li><a href="#">Careers</a></li>
+            <li><a href="#">Press</a></li>
+            <li><a href="#">Sustainability</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>Customer Service</h3>
+          <ul>
+            <li><a href="#">Help Center</a></li>
+            <li><a href="#">Track Order</a></li>
+            <li><a href="#">Shipping Info</a></li>
+            <li><a href="#">Contact Us</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>Quick Links</h3>
+          <ul>
+            <li><a href="index.html#deals">Flash Deals</a></li>
+            <li><a href="index.html#trending">Trending</a></li>
+            <li><a href="index.html#brands">Top Brands</a></li>
+            <li><a href="#">Gift Cards</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>Policies &amp; Careers</h3>
+          <ul>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Service</a></li>
+            <li><a href="#">Return Policy</a></li>
+            <li><a href="#">Careers at NovaCart</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div class="container footer-bottom-inner">
+          <p>© 2026 NovaCart. All rights reserved.</p>
+          <p class="footer-tagline">Designed with an original identity — inspired by, not copied from, anyone.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/novacart.js"></script>
+  </body>
+</html>

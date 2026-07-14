@@ -1,0 +1,7 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Insulated Steel Bottle">
+  <rect width="800" height="600" rx="40" fill="#e0e7ff"/>
+  <rect x="330" y="180" width="140" height="260" rx="40" fill="#3730a3"/>
+  <rect x="360" y="130" width="80" height="50" rx="15" fill="#1e1b4b"/>
+  <rect x="380" y="90" width="40" height="40" rx="20" fill="#4f46e5"/>
+  <text x="400" y="520" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="32" font-weight="700" fill="#312e81">Steel Bottle</text>
+</svg>

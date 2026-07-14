@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Action camera">
+  <rect width="800" height="600" rx="40" fill="#fef3c7"/>
+  <rect x="220" y="180" width="360" height="220" rx="40" fill="#111827"/>
+  <rect x="250" y="205" width="300" height="170" rx="28" fill="#f59e0b"/>
+  <rect x="290" y="245" width="220" height="90" rx="20" fill="#111827"/>
+  <circle cx="400" cy="292" r="44" fill="#fde68a"/>
+  <rect x="300" y="130" width="200" height="42" rx="21" fill="#92400e"/>
+  <text x="400" y="520" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="34" font-weight="700" fill="#b45309">Camera</text>
+</svg>

@@ -1,0 +1,25 @@
+/* =========================================================
+   wishlist.css — Wishlist page
+   ========================================================= */
+
+.wishlist-section {
+  background: var(--color-background);
+}
+
+.wishlist-btn-filled {
+  color: #ef4444;
+}
+
+.btn-add-cart {
+  background: var(--color-secondary);
+  color: #fff;
+  padding: 10px 16px;
+  border-radius: var(--radius-sm);
+  font-size: 0.85rem;
+  font-weight: 600;
+  transition: background var(--transition-base);
+}
+
+.btn-add-cart:hover {
+  background: var(--color-primary);
+}

@@ -1,0 +1,148 @@
+/* =========================================================
+   hero.css — Hero banner section
+   ========================================================= */
+
+.hero {
+  background: linear-gradient(160deg, #eef2ff 0%, var(--color-background) 55%);
+  overflow: hidden;
+  position: relative;
+  padding: 96px 0;
+}
+
+.hero-inner {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  align-items: center;
+  gap: 48px;
+}
+
+.hero-badge {
+  display: inline-block;
+  background: rgba(37, 99, 235, 0.1);
+  color: var(--color-primary);
+  font-size: 0.82rem;
+  font-weight: 600;
+  padding: 8px 16px;
+  border-radius: 999px;
+  margin-bottom: 20px;
+}
+
+.hero-content h1 {
+  font-size: 3rem;
+  font-weight: 800;
+  letter-spacing: -0.5px;
+  margin-bottom: 20px;
+}
+
+.hero-content h1 em {
+  font-style: normal;
+  color: var(--color-primary);
+}
+
+.hero-sub {
+  font-size: 1.05rem;
+  color: var(--color-text-light);
+  max-width: 480px;
+  margin-bottom: 32px;
+}
+
+.hero-cta-group {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 48px;
+}
+
+.hero-stats {
+  display: flex;
+  gap: 40px;
+}
+
+.hero-stat {
+  display: flex;
+  flex-direction: column;
+}
+
+.hero-stat strong {
+  font-family: var(--font-heading);
+  font-size: 1.4rem;
+  color: var(--color-secondary);
+}
+
+.hero-stat span {
+  font-size: 0.82rem;
+  color: var(--color-text-light);
+}
+
+/* ---------- Hero visual ---------- */
+.hero-visual {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero-illustration {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  max-width: 420px;
+  border-radius: var(--radius-lg);
+  background: linear-gradient(135deg, var(--color-primary), var(--color-secondary));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: rgba(255, 255, 255, 0.85);
+  font-weight: 600;
+  font-family: var(--font-heading);
+  box-shadow: var(--shadow-lg);
+  position: relative;
+}
+
+.hero-illustration::before {
+  content: '';
+  position: absolute;
+  inset: 20px;
+  border: 1.5px dashed rgba(255, 255, 255, 0.35);
+  border-radius: var(--radius-md);
+}
+
+.floating-badge {
+  position: absolute;
+  background: #fff;
+  padding: 10px 18px;
+  border-radius: var(--radius-sm);
+  box-shadow: var(--shadow-md);
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--color-secondary);
+  animation: floaty 4s ease-in-out infinite;
+}
+
+.badge-discount {
+  top: 6%;
+  left: -4%;
+  color: var(--color-accent);
+}
+
+.badge-shipping {
+  bottom: 14%;
+  right: -6%;
+  color: var(--color-success);
+  animation-delay: 0.8s;
+}
+
+.badge-rating {
+  bottom: -4%;
+  left: 20%;
+  color: var(--color-primary);
+  animation-delay: 1.6s;
+}
+
+@keyframes floaty {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}

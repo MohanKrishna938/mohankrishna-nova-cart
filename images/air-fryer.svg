@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Air fryer">
+  <rect width="800" height="600" rx="40" fill="#fff7ed"/>
+  <rect x="220" y="180" width="360" height="240" rx="60" fill="#fb923c"/>
+  <rect x="260" y="220" width="280" height="160" rx="38" fill="#fff"/>
+  <rect x="290" y="250" width="220" height="100" rx="20" fill="#fdba74"/>
+  <circle cx="330" cy="300" r="16" fill="#9a2c00"/>
+  <circle cx="470" cy="300" r="16" fill="#9a2c00"/>
+  <rect x="285" y="130" width="230" height="34" rx="17" fill="#c2410c"/>
+  <text x="400" y="520" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="34" font-weight="700" fill="#9a2c00">Air Fryer</text>
+</svg>
